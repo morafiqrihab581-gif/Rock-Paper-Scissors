@@ -48,7 +48,7 @@ rock-paper-scissors/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/rock-paper-scissors.git
+git clone https://github.com/morafiqrihab581-gif/Rock-Paper-Scissors.git
 ```
 
 ### 2. Open the project folder
